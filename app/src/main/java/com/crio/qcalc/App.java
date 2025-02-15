@@ -20,5 +20,14 @@ public class App {
         System.out.println(sc.getResult());
         sc.divide(1, 1);
         System.out.println(sc.getResult());
+
+        ScientificCalculator calc = new ScientificCalculator();
+        System.out.println("cube = " + calc.cubeOf(4.0));
+        System.out.println("modulo = " + calc.modulo(5, 2));
+        System.out.println("modulo = " + calc.squareOf(5));
+        System.out.println("modulo = " + calc.powerOf(5, 2));
+        System.out.println("modulo = " + calc.squareRoot(4));
+        System.out.println("modulo = " + calc.modulo_double(4,1));
     }
 }
+

@@ -44,5 +44,4 @@ public class StandardCalculator {
         System.out.println("Standard Calculator Result:"+ getResult());
     }
 
-
 }

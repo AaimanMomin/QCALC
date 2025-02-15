@@ -10,5 +10,15 @@ public class App {
 
     public static void main(String[] args) {
         System.out.println(new App().getGreeting());
+
+        StandardCalculator sc = new StandardCalculator();
+        sc.add(1, 1);
+        System.out.println(sc.getResult());
+        sc.subtract(1, 1);
+        System.out.println(sc.getResult());
+        sc.multiply(1, 1);
+        System.out.println(sc.getResult());
+        sc.divide(1, 1);
+        System.out.println(sc.getResult());
     }
 }

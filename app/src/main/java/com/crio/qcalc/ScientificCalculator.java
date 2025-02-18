@@ -20,7 +20,7 @@ public class ScientificCalculator {
          return dividend % divisor;
      }
 
-     public double modulo_double(double dividend, double divisor) {
-         return (dividend % divisor);
+     public int modulo_double(double dividend, double divisor) {
+         return (int)(dividend % divisor);
      }
 }
